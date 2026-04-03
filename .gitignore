@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+dist/
+web-build/
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+.env
+.env.local
+.env*.local
+*.log
+npm-debug.log*
